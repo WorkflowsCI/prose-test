@@ -1,4 +1,4 @@
-name: create hackathon issues
+name: create hackathon issues lalalalala
 
 on:
   workflow_dispatch:
